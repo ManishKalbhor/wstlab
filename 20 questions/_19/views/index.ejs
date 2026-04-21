@@ -1,0 +1,28 @@
+<!-- Create a Node.js application using the Express framework and 
+EJS template engine to display a dynamic list of items 
+(e.g., a Product Catalog or Student List). -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Catalog</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        .product-card { border: 1px solid #ddd; padding: 10px; margin: 10px 0; border-left: 5px solid #3498db; }
+        .price { color: green; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Welcome to <%= storeName %></h1>
+    <p>Current Date: <%= date %></p>
+
+    <div class="catalog">
+        <% products.forEach(function(item) { %>
+            <div class="product-card">
+                <h3><%= item.name %></h3>
+                <p class="price">Price: ₹<%= item.price %></p>
+            </div>
+        <% }); %>
+    </div>
+</body>
+</html>

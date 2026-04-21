@@ -1,0 +1,30 @@
+<!-- Create an HTML form to collect student feedback. 
+Use Node.js and Express to capture the submitted data and display it on a response page. -->
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Feedback</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; line-height: 1.6; }
+        form { max-width: 400px; background: #f9f9f9; padding: 20px; border-radius: 8px; }
+        input, textarea { width: 100%; padding: 8px; margin: 10px 0; box-sizing: border-box; }
+        button { background: #3498db; color: white; border: none; padding: 10px 15px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h2>Course Feedback Form</h2>
+    <form action="/submit-feedback" method="POST">
+        <label>Full Name:</label>
+        <input type="text" name="studentName" required>
+        
+        <label>Your Feedback:</label>
+        <textarea name="message" rows="4" required></textarea>
+        
+        <button type="submit">Submit Feedback</button>
+    </form>
+</body>
+</html>
